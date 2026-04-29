@@ -1,0 +1,6 @@
+This is a sample payload for demonstration purposes.
+Use this file with the obfuscation engine:
+
+  obfuscate encode -t xor=41 -i examples/sample.txt
+  obfuscate encode -t zlib,xor=deadbeef,b64 -i examples/sample.txt
+  obfuscate encode -t uuid -i examples/sample.txt
